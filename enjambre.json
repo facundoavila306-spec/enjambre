@@ -1,1 +1,1 @@
-{"version": "3.00", "notas": "Cada Reina tiene su espora de colmena: una habilidad para soltar sobre el mapa, que vuelve a los 4 minutos. Las otras colmenas también usan la suya.", "archivo": "juego/3.00/index.html", "sha256": "1758a85e63fd6fbd332b869e6af09dfa58f34276e7f822e20b2461d7b2f595da", "minimoExe": "1.0.0"}
+{"version": "3.01", "notas": "La espora de colmena pasa a un botón chico en la barra de arriba, al lado de la Meta.", "archivo": "juego/3.01/index.html", "sha256": "123e57edfb5d9e5db7591bd3e0ea1cf87efd63f38b7351df4b2279315ad1099c", "minimoExe": "1.0.0"}
